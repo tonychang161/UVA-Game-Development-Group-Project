@@ -1,4 +1,0 @@
-repository "ElementalSwap/ElementalSwap@2475803393195@cloud"
-  path "/"
-    br "/main"
-    co "/main"
