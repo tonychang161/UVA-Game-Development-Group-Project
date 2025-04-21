@@ -118,7 +118,7 @@ public class LogicScript : MonoBehaviour
     {
         //Restart game from level 1
         level = 1;
-        hasWon = false;
+        //hasWon = false;
         SceneManager.LoadScene(0);
     }
 
