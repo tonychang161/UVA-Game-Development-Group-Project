@@ -4,7 +4,11 @@
 TagManager:
   serializedVersion: 2
   tags:
+<<<<<<< HEAD
+  - Heavy
+=======
   - Fireball
+>>>>>>> 7c36816884c381c90427e5a2362f851fda1b28f0
   layers:
   - Default
   - TransparentFX
