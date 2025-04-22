@@ -76,6 +76,10 @@ public class PlayerMovement : MonoBehaviour
             transform.localScale = new Vector3(Mathf.Sign(moveInput) * originalScale.x, originalScale.y, originalScale.z);
         }
     }
+    public bool canAttack()
+    {
+        return isGrounded == true;
+    }
 
     // Draw the ground check box in the editor for debugging
     void OnDrawGizmos()
