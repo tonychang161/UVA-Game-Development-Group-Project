@@ -3,20 +3,23 @@ using UnityEngine;
 public class EarthElement : ElementBase
 {
     private Rigidbody2D rb;
-    private bool nearHeavyObject;
-    private Rigidbody2D heavyObjectRb;
+    private PlayerMovement playerMovement;
+    private bool nearHeavyObject = false;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        playerMovement = GetComponent<PlayerMovement>();
     }
 
     void Update()
     {
-        if (nearHeavyObject && Input.GetKey(KeyCode.E)) // E to push
+        float moveInput = Input.GetAxisRaw("Horizontal");
+
+        if (nearHeavyObject && moveInput != 0)
         {
-            Vector2 pushDirection = new Vector2(Input.GetAxisRaw("Horizontal"), 0);
-            heavyObjectRb.velocity = new Vector2(pushDirection.x * 3f, heavyObjectRb.velocity.y);
+            //Reduce player speed while pushing/pulling
+            rb.velocity = new Vector2(moveInput * (playerMovement.moveSpeed * 0.5f), rb.velocity.y);
         }
     }
 
@@ -25,7 +28,6 @@ public class EarthElement : ElementBase
         if (collision.gameObject.CompareTag("Heavy"))
         {
             nearHeavyObject = true;
-            heavyObjectRb = collision.gameObject.GetComponent<Rigidbody2D>();
         }
     }
 
@@ -34,7 +36,6 @@ public class EarthElement : ElementBase
         if (collision.gameObject.CompareTag("Heavy"))
         {
             nearHeavyObject = false;
-            heavyObjectRb = null;
         }
     }
 
