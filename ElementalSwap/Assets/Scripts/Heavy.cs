@@ -1,0 +1,83 @@
+using UnityEngine;
+
+public class Heavy : MonoBehaviour
+{
+    private Rigidbody2D rb;
+    private Transform player;
+    private bool touchingPlayer = false;
+    private bool grabbed = false;
+
+    public float followSpeed = 50f; //How fast the box follows the player when grabbed
+
+    void Start()
+    {
+        rb = GetComponent<Rigidbody2D>();
+    }
+
+    void Update()
+    {
+        if (grabbed)
+        {
+            //Unlock X and follow player horizontally
+            UnlockX();
+            Vector2 targetPosition = new Vector2(player.position.x, rb.position.y);
+            rb.position = Vector2.MoveTowards(rb.position, targetPosition, followSpeed * Time.deltaTime);
+
+            //Release grab if right-click released
+            if (!Input.GetMouseButton(1))
+            {
+                grabbed = false;
+            }
+        }
+        else
+        {
+            if (touchingPlayer)
+            {
+                UnlockX(); //Allow pushing (box unlocked while touching player)
+                
+                //Grab logic
+                if (Input.GetMouseButtonDown(1))
+                {
+                    grabbed = true;
+                }
+            }
+            else
+            {
+                LockX(); //Lock X when not touching player and not grabbed
+            }
+        }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            touchingPlayer = true;
+            player = collision.transform; //Track player reference for pulling
+        }
+    }
+
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            touchingPlayer = false;
+
+            //Only lock if not grabbed
+            if (!grabbed)
+            {
+                LockX();
+            }
+        }
+    }
+
+    private void UnlockX()
+    {
+        rb.constraints = RigidbodyConstraints2D.FreezeRotation;
+    }
+
+    private void LockX()
+    {
+        rb.constraints = RigidbodyConstraints2D.FreezeRotation | RigidbodyConstraints2D.FreezePositionX;
+    }
+}
