@@ -16,10 +16,13 @@ public class EarthElement : ElementBase
     {
         float moveInput = Input.GetAxisRaw("Horizontal");
 
-        if (nearHeavyObject && moveInput != 0)
+        if (nearHeavyObject)
         {
-            //Reduce player speed while pushing/pulling
-            rb.velocity = new Vector2(moveInput * (playerMovement.moveSpeed * 0.5f), rb.velocity.y);
+            playerMovement.speedModifier = 0.5f; // Reduce speed while near box
+        }
+        else
+        {
+            playerMovement.speedModifier = 1f; // Normal speed
         }
     }
 

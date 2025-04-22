@@ -5,6 +5,7 @@ public class PlayerMovement : MonoBehaviour
 {
     public float moveSpeed = 5f;
     public float jumpForce = 12f;
+    public float speedModifier = 1f; // Speed modifier when pushing heavy objects
 
     public Transform groundCheck;
     public float groundCheckRadius = 0.1f;
@@ -67,7 +68,7 @@ public class PlayerMovement : MonoBehaviour
 
         // Apply movement
         Vector2 velocity = rb.velocity;
-        velocity.x = moveInput * moveSpeed;
+        velocity.x = moveInput * moveSpeed * speedModifier; //Apply speed modifier when pushing heavy objects
         rb.velocity = velocity;
 
         // Flip sprite

@@ -7,7 +7,7 @@ public class Heavy : MonoBehaviour
     private bool touchingPlayer = false;
     private bool grabbed = false;
 
-    public float followSpeed = 10f; //How fast the box follows the player when grabbed
+    public float followSpeed = 50f; //How fast the box follows the player when grabbed
 
     void Start()
     {
@@ -21,7 +21,7 @@ public class Heavy : MonoBehaviour
             //Unlock X and follow player horizontally
             UnlockX();
             Vector2 targetPosition = new Vector2(player.position.x, rb.position.y);
-            rb.MovePosition(Vector2.Lerp(rb.position, targetPosition, followSpeed * Time.deltaTime));
+            rb.position = Vector2.MoveTowards(rb.position, targetPosition, followSpeed * Time.deltaTime);
 
             //Release grab if right-click released
             if (!Input.GetMouseButton(1))

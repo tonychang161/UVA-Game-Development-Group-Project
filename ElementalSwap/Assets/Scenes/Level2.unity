@@ -430,6 +430,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6ade9aa84f4aa0249b0615c2370f0c63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  followSpeed: 5
 --- !u!1 &1387316892
 GameObject:
   m_ObjectHideFlags: 0
@@ -962,6 +963,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 17472137242579782, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4111935938049567581, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4111935938049567581, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4111935938049567581, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: -7.826
@@ -1003,6 +1016,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4151762077381053924, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1703849617, guid: c39713ada4ee1564ca74a18bcc5fedf1, type: 3}
+    - target: {fileID: 4151762077381053924, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_SortingLayer
       value: 2
       objectReference: {fileID: 0}
@@ -1017,6 +1034,30 @@ PrefabInstance:
     - target: {fileID: 7068583635205479001, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 8597768375372236971, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: m_Size.x
+      value: 1.1555257
+      objectReference: {fileID: 0}
+    - target: {fileID: 8597768375372236971, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: m_Size.y
+      value: 1.4654698
+      objectReference: {fileID: 0}
+    - target: {fileID: 8597768375372236971, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.00900054
+      objectReference: {fileID: 0}
+    - target: {fileID: 8597768375372236971, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.025106192
+      objectReference: {fileID: 0}
+    - target: {fileID: 8597768375372236971, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8597768375372236971, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 1.5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
