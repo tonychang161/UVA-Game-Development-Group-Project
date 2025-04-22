@@ -43,5 +43,13 @@ public class SidewaysEnemy : MonoBehaviour
         //{
         //    collision.GetComponent<Health>().TakeDamage(damage);
         //}
+        if (collision.tag == "Fireball")
+        {
+            Deactivate();
+        }
+    }
+    private void Deactivate()
+    {
+        gameObject.SetActive(false);
     }
 }

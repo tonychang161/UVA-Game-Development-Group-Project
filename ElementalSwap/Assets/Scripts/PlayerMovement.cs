@@ -73,12 +73,12 @@ public class PlayerMovement : MonoBehaviour
         // Flip sprite
         if (moveInput != 0)
         {
-            transform.localScale = new Vector3(Mathf.Sign(-1*moveInput) * originalScale.x, originalScale.y, originalScale.z);
+            transform.localScale = new Vector3(Mathf.Sign(moveInput) * originalScale.x, originalScale.y, originalScale.z);
         }
     }
     public bool canAttack()
     {
-        return isGrounded == true;
+        return true;
     }
 
     // Draw the ground check box in the editor for debugging
