@@ -1,0 +1,95 @@
+using UnityEngine;
+
+[RequireComponent(typeof(Rigidbody2D))]
+public class PlayerMovement : MonoBehaviour
+{
+    public float moveSpeed = 5f;
+    public float jumpForce = 12f;
+
+    public Transform groundCheck;
+    public float groundCheckRadius = 0.1f;
+    public LayerMask groundLayer;
+    public Vector2 boxSize;
+
+    private Rigidbody2D rb;
+    private Vector3 originalScale;
+
+    private bool isGrounded;
+
+    // Coyote Time
+    public float coyoteTime = 0.1f;
+    private float coyoteTimeCounter;
+
+    // Jump Buffer
+    public float jumpBufferTime = 0.1f;
+    private float jumpBufferCounter;
+
+    void Start()
+    {
+        rb = GetComponent<Rigidbody2D>();
+        originalScale = transform.localScale;
+        boxSize = new Vector2(GetComponent<Collider2D>().bounds.size.x * 0.9f, 0.1f);
+    }
+
+    void Update()
+    {
+        // Ground Check
+        Collider2D hit = Physics2D.OverlapBox(groundCheck.position, boxSize, 0f, groundLayer);
+        isGrounded = hit != null;
+
+        float moveInput = Input.GetAxisRaw("Horizontal");
+
+        // Coyote Time Logic
+        if (isGrounded)
+            coyoteTimeCounter = coyoteTime;
+        else
+            coyoteTimeCounter -= Time.deltaTime;
+
+        // Jump Buffer Logic
+        if (Input.GetButtonDown("Jump"))
+            jumpBufferCounter = jumpBufferTime;
+        else
+            jumpBufferCounter -= Time.deltaTime;
+
+        // Jump Logic
+        if (coyoteTimeCounter > 0f && jumpBufferCounter > 0f)
+        {
+            rb.velocity = new Vector2(rb.velocity.x, jumpForce);
+            jumpBufferCounter = 0f;
+            coyoteTimeCounter = 0f;
+        }
+
+        // Short jump if released early
+        if (Input.GetButtonUp("Jump") && rb.velocity.y > 0)
+        {
+            rb.velocity = new Vector2(rb.velocity.x, rb.velocity.y * 0.5f);
+        }
+
+        // Apply movement
+        Vector2 velocity = rb.velocity;
+        velocity.x = moveInput * moveSpeed;
+        rb.velocity = velocity;
+
+        // Flip sprite
+        if (moveInput != 0)
+        {
+            transform.localScale = new Vector3(Mathf.Sign(moveInput) * originalScale.x, originalScale.y, originalScale.z);
+        }
+    }
+
+    // Draw the ground check box in the editor for debugging
+    void OnDrawGizmos()
+    {
+        if (groundCheck != null)
+        {
+            // Match gizmo size to player's collider width
+            Collider2D col = GetComponent<Collider2D>();
+            if (col != null)
+            {
+                Vector2 calculatedSize = new Vector2(col.bounds.size.x * 0.9f, 0.1f);
+                Gizmos.color = Color.red;
+                Gizmos.DrawWireCube(groundCheck.position, calculatedSize);
+            }
+        }
+    }
+}
