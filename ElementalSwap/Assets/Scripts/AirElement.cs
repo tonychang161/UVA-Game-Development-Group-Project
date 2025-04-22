@@ -4,6 +4,10 @@ using UnityEngine;
 
 public class AirElement : MonoBehaviour
 {
+
+    private Rigidbody2D rb;
+    private bool holdingSpace;
+
     // Start is called before the first frame update
     void Start()
     {
