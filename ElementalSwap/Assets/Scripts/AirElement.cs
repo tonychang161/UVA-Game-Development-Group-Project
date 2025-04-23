@@ -7,16 +7,28 @@ public class AirElement : MonoBehaviour
 
     private Rigidbody2D rb;
     private bool holdingSpace;
+    public float glidingSpeed;
+
+    public float _initialGravityScale;
+
 
     // Start is called before the first frame update
     void Start()
     {
-        
+        rb = GetComponent<Rigidbody2D>();
+        _initialGravityScale = rb.gravityScale;
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        var glidingInput = Input.GetButton("Jump");
+        if (glidingInput && rb.velocity.y <= 0){
+            rb.gravityScale = 0;
+            rb.velocity = new Vector2(rb.velocity.x, -glidingSpeed);
+        }
+        else{
+            rb.gravityScale = _initialGravityScale;
+        }
     }
 }
