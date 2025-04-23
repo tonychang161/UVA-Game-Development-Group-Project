@@ -8,7 +8,7 @@ using Unity.VisualScripting;
 public class LogicScript : MonoBehaviour
 {
 
-    public int level = 1;
+    public int level;
     public Text levelText;
     public GameObject gameOverScreen;
 
@@ -72,7 +72,8 @@ public class LogicScript : MonoBehaviour
         //Make sure to have null checks in case you can't find the object in the scene.
         if (levelText != null)
         {
-            levelText.text = "Level " + level.ToString();
+            level = int.Parse(levelText.text.Split(' ')[1]); //Extract level number from text
+            Debug.Log("Level: " + level);
         }
         else
         {
@@ -93,9 +94,6 @@ public class LogicScript : MonoBehaviour
     //Switches the scene based on the build index of the next level (set in Unity).
     public void nextLevel()
     {
-        level++;
-        levelText.text = "Level " + level.ToString();
-
         //Load next level
         int nextLevelIndex = SceneManager.GetActiveScene().buildIndex + 1;
         if (nextLevelIndex < SceneManager.sceneCountInBuildSettings)
@@ -116,8 +114,6 @@ public class LogicScript : MonoBehaviour
 
     public void restartGame()
     {
-        //Restart game from level 1
-        level = 1;
         //hasWon = false;
         SceneManager.LoadScene(0);
     }

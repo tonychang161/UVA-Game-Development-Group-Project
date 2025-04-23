@@ -24,13 +24,13 @@ public class ElementController : MonoBehaviour
         switch (level)
         {
             case 1:
-                ActivateElement(airElement, airSprite);
+                ActivateElement(waterElement, waterSprite);
                 break;
             case 2:
                 ActivateElement(earthElement, earthSprite);
                 break;
             case 3:
-                ActivateElement(waterElement, waterSprite);
+                ActivateElement(airElement, airSprite);
                 break;
             case 4:
                 ActivateElement(fireElement, fireSprite);
