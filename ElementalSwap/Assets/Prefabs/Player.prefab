@@ -45,6 +45,9 @@ GameObject:
   - component: {fileID: 8597768375372236971}
   - component: {fileID: 6606304690246792580}
   - component: {fileID: 8537080289829965272}
+  - component: {fileID: -4608415993454555077}
+  - component: {fileID: 7941355489926989483}
+  - component: {fileID: 9000330753608870642}
   m_Layer: 3
   m_Name: Player
   m_TagString: Player
@@ -228,3 +231,43 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   elementSprite: {fileID: 1703849617, guid: c39713ada4ee1564ca74a18bcc5fedf1, type: 3}
+--- !u!114 &-4608415993454555077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7068583635205479001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93dc5fefe06af40089592c79cacf0d0c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &7941355489926989483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7068583635205479001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a9604074b784bb46ad23ddd8b706f36, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attackCooldown: 0
+  firePoint: {fileID: 0}
+  fireballs: []
+  fireballSound: {fileID: 0}
+--- !u!114 &9000330753608870642
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7068583635205479001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ae687f5289e62144a4cfd65cb9311e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
