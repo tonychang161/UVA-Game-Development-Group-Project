@@ -39,12 +39,18 @@ public class PlayerMovement : MonoBehaviour
     {
         // Ground Check
         isGrounded = false;
+        if (Mathf.Abs(rb.velocity.y) < 1e-4f)
+        {
+            rb.velocity = new Vector2(rb.velocity.x, 0f);
+        }
         if (rb.velocity.y <= 0) // Only check for ground when falling or standing
         {
             Collider2D hit = Physics2D.OverlapBox(groundCheck.position, boxSize, 0f, groundLayer);
             if (hit != null)
                 isGrounded = true;
         }
+        Debug.Log(isGrounded);
+        Debug.Log(rb.velocity.y);
 
         float moveInput = Input.GetAxisRaw("Horizontal");
 
