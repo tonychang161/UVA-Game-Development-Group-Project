@@ -11,14 +11,19 @@ public class EarthElement : ElementBase
     [SerializeField] private GameObject[] boulders;
     private float cooldownTimer = Mathf.Infinity;
 
+    public LogicScript logic;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         playerMovement = GetComponent<PlayerMovement>();
+        logic = LogicScript.instance;
     }
 
     void Update()
     {
+        if (!logic.hasStarted) return;
+        if (!playerMovement.alive) return;
         float moveInput = Input.GetAxisRaw("Horizontal");
 
         if (nearHeavyObject)

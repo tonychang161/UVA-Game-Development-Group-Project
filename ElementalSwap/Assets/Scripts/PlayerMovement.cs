@@ -29,7 +29,7 @@ public class PlayerMovement : MonoBehaviour
 
     public LogicScript logic;
 
-    private bool alive = true;
+    public bool alive = true;
 
     void Start()
     {
@@ -41,7 +41,7 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        if (!alive) return;
+        if (!alive || !logic.hasStarted) return;
         // Ground Check
         isGrounded = false;
         if (Mathf.Abs(rb.velocity.y) < 1e-4f)

@@ -13,6 +13,7 @@ public class LogicScript : MonoBehaviour
     public GameObject gameOverScreen;
     public GameObject panel;
     private bool hasDiedThisLevel = false;
+    public bool hasStarted;
 
     public static LogicScript instance;
 
@@ -62,6 +63,7 @@ public class LogicScript : MonoBehaviour
         //We have to find the buttons in the GameOverScreen and set up their logic here.
         //This finds the button and adds a listener to it in runtime.
         Button restartButton = gameOverScreen?.transform.Find("RestartButton")?.GetComponent<Button>();
+        Button continueButton = panel?.transform.Find("ContinueButton")?.GetComponent<Button>();
         if (restartButton != null)
         {
             restartButton.onClick.RemoveAllListeners();
@@ -70,6 +72,16 @@ public class LogicScript : MonoBehaviour
         else
         {
             Debug.LogError("RestartButton not found!");
+        }
+
+        if (continueButton != null)
+        {
+            continueButton.onClick.RemoveAllListeners();
+            continueButton.onClick.AddListener(closeInstruction);
+        }
+        else
+        {
+            Debug.LogError("ContinueButton not found!");
         }
 
         //Make sure to have null checks in case you can't find the object in the scene.
@@ -98,6 +110,9 @@ public class LogicScript : MonoBehaviour
         {
             panel.SetActive(false);
         }
+
+        if(level <= 4) hasStarted = false;
+        else hasStarted = true;
 
     }
 
@@ -133,6 +148,12 @@ public class LogicScript : MonoBehaviour
     {
         hasDiedThisLevel = true;
         gameOverScreen.SetActive(true);
+    }
+
+    public void closeInstruction()
+    {   
+        hasStarted = true;
+        panel.SetActive(false);
     }
 
 }
