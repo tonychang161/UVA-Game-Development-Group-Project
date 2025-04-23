@@ -65,7 +65,6 @@ public class EarthElement : ElementBase
         cooldownTimer = 0;
 
         int boulderIndex = FindBoulder();
-        Debug.Log("Boulder Index: " + boulderIndex);
         boulders[boulderIndex].transform.position = boulderPoint.position;
         boulders[boulderIndex].GetComponent<Boulder>().SetDirection(Mathf.Sign(transform.localScale.x));
     }

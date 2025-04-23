@@ -49,8 +49,6 @@ public class PlayerMovement : MonoBehaviour
             if (hit != null)
                 isGrounded = true;
         }
-        Debug.Log(isGrounded);
-        Debug.Log(rb.velocity.y);
 
         float moveInput = Input.GetAxisRaw("Horizontal");
 

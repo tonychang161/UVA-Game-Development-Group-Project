@@ -8,6 +8,9 @@ TagManager:
   - Alter
   - Fireball
   - Boulder
+  - Chest
+  - Wall
+  - Enemy
   layers:
   - Default
   - TransparentFX

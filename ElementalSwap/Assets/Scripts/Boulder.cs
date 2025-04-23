@@ -20,6 +20,14 @@ public class Boulder : MonoBehaviour
         if (lifetime > 5) gameObject.SetActive(false);
     }
 
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Wall"))
+        {
+            Deactivate();
+        }
+    }
+
     public void SetDirection(float _direction)
     {
         lifetime = 0;

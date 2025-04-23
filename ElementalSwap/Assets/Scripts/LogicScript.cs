@@ -73,7 +73,6 @@ public class LogicScript : MonoBehaviour
         if (levelText != null)
         {
             level = int.Parse(levelText.text.Split(' ')[1]); //Extract level number from text
-            Debug.Log("Level: " + level);
         }
         else
         {
