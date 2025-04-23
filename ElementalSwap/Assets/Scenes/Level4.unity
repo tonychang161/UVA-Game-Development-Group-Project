@@ -1716,6 +1716,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -1226994672, guid: c39713ada4ee1564ca74a18bcc5fedf1, type: 3}
+    - target: {fileID: 6606304690246792580, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: jumpForce
+      value: 12
+      objectReference: {fileID: 0}
     - target: {fileID: 7068583635205479001, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_Name
       value: Player

@@ -111,7 +111,7 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 1361698665
-  m_SortingLayer: 3
+  m_SortingLayer: 2
   m_SortingOrder: 1
   m_Sprite: {fileID: 345819795, guid: e0d4e120000854b62ba92e89215abd16, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -208,8 +208,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0d93a352196edf4ab08dd39f001ea93, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 5
-  jumpForce: 12
+  fallMultiplier: 2.5
+  moveSpeed: 3
+  jumpForce: 6
   speedModifier: 1
   groundCheck: {fileID: 17472137242579782}
   groundCheckRadius: 0.1
@@ -218,7 +219,7 @@ MonoBehaviour:
     m_Bits: 64
   boxSize: {x: 0, y: 0}
   coyoteTime: 0.1
-  jumpBufferTime: 0.1
+  jumpBufferTime: 0.05
   logic: {fileID: 0}
 --- !u!114 &-4608415993454555077
 MonoBehaviour:
@@ -273,6 +274,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   elementSprite: {fileID: 2082795833, guid: e0d4e120000854b62ba92e89215abd16, type: 3}
+  boulderPoint: {fileID: 0}
+  boulders: []
 --- !u!114 &3443104870535351231
 MonoBehaviour:
   m_ObjectHideFlags: 0
