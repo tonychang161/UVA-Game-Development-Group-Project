@@ -4917,6 +4917,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 109264282222602276, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_text
+      value: Welcome to the forest peaks, where those as the masters of the element
+        of Air learn to move with grace! In this level, you'll discover the power
+        of the wind. Hold down the space bar while falling to glide gently through
+        the air. Need to cover long gaps or avoid danger below? Time your glides
+        wisely and let the wind carry you to safety!
+      objectReference: {fileID: 0}
+    - target: {fileID: 109264282222602276, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_fontSize
+      value: 75
+      objectReference: {fileID: 0}
+    - target: {fileID: 109264282222602276, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 75
+      objectReference: {fileID: 0}
     - target: {fileID: 695620635463202760, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -4996,6 +5012,22 @@ PrefabInstance:
     - target: {fileID: 695620635463202760, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1089455095110846828, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -13.341193
+      objectReference: {fileID: 0}
+    - target: {fileID: 1089455095110846828, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -172.17862
+      objectReference: {fileID: 0}
+    - target: {fileID: 4906242949479436390, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5562820536708644475, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_Text
+      value: Level 3
       objectReference: {fileID: 0}
     - target: {fileID: 8371569314327122540, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_Name
@@ -6885,7 +6917,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 8.25, y: 1, z: 0}
-  m_LocalScale: {x: 0.53154, y: 0.53154, z: 0.53154}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
