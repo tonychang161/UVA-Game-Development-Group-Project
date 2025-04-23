@@ -37,11 +37,12 @@ public class PlayerMovement : MonoBehaviour
         originalScale = transform.localScale;
         boxSize = new Vector2(GetComponent<Collider2D>().bounds.size.x * 0.9f, 0.1f);
         logic = LogicScript.instance;
+        alive = true;
     }
 
     void Update()
     {
-        if (!alive || !logic.hasStarted) return;
+        if (!alive /*|| !logic.hasStarted*/) return;
         // Ground Check
         isGrounded = false;
         if (Mathf.Abs(rb.velocity.y) < 1e-4f)
