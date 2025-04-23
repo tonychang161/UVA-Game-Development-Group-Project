@@ -4,11 +4,10 @@
 TagManager:
   serializedVersion: 2
   tags:
-<<<<<<< HEAD
   - Heavy
-=======
+  - Alter
   - Fireball
->>>>>>> 7c36816884c381c90427e5a2362f851fda1b28f0
+  - Boulder
   layers:
   - Default
   - TransparentFX
@@ -17,7 +16,7 @@ TagManager:
   - Water
   - UI
   - Terrain
-  - Background
+  - 
   - 
   - 
   - 
@@ -48,9 +47,6 @@ TagManager:
     locked: 0
   - name: Background
     uniqueID: 1001311993
-    locked: 0
-  - name: Terrain
-    uniqueID: 2718893207
     locked: 0
   - name: Player
     uniqueID: 1361698665

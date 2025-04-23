@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 5207019757525628498}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.09, z: 0}
+  m_LocalPosition: {x: 0, y: -1.55, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -44,10 +44,11 @@ GameObject:
   - component: {fileID: 8876143856369416308}
   - component: {fileID: 8597768375372236971}
   - component: {fileID: 6606304690246792580}
-  - component: {fileID: 8537080289829965272}
   - component: {fileID: -4608415993454555077}
   - component: {fileID: 7941355489926989483}
   - component: {fileID: 9000330753608870642}
+  - component: {fileID: 3589710949642064191}
+  - component: {fileID: 3443104870535351231}
   m_Layer: 3
   m_Name: Player
   m_TagString: Player
@@ -65,7 +66,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -7.44, y: -3.6, z: 0}
-  m_LocalScale: {x: 10, y: 10, z: 1}
+  m_LocalScale: {x: 0.75, y: 0.75, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 17472137242579782}
@@ -112,7 +113,7 @@ SpriteRenderer:
   m_SortingLayerID: 1361698665
   m_SortingLayer: 2
   m_SortingOrder: 1
-  m_Sprite: {fileID: 21300002, guid: 479c3cf2957c1e44c9a43a219f1039a2, type: 3}
+  m_Sprite: {fileID: 345819795, guid: e0d4e120000854b62ba92e89215abd16, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -182,18 +183,18 @@ BoxCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0.0052649155, y: -0.017502703}
+  m_Offset: {x: 0.08653355, y: -0.60033965}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.16, y: 0.16}
+    oldSize: {x: 3, y: 3}
     newSize: {x: 0.16, y: 0.16}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 0.14879133, y: 0.13233283}
+  m_Size: {x: 1.5007238, y: 1.8552794}
   m_EdgeRadius: 0
 --- !u!114 &6606304690246792580
 MonoBehaviour:
@@ -218,19 +219,7 @@ MonoBehaviour:
   boxSize: {x: 0, y: 0}
   coyoteTime: 0.1
   jumpBufferTime: 0.1
---- !u!114 &8537080289829965272
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7068583635205479001}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9c757113472a3ab409f23da42874b149, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  elementSprite: {fileID: 1703849617, guid: c39713ada4ee1564ca74a18bcc5fedf1, type: 3}
+  logic: {fileID: 0}
 --- !u!114 &-4608415993454555077
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -271,3 +260,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8ae687f5289e62144a4cfd65cb9311e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &3589710949642064191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7068583635205479001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c757113472a3ab409f23da42874b149, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  elementSprite: {fileID: 2082795833, guid: e0d4e120000854b62ba92e89215abd16, type: 3}
+--- !u!114 &3443104870535351231
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7068583635205479001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abbb14d902782b749bb1e88994cf915c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  airElement: {fileID: -4608415993454555077}
+  earthElement: {fileID: 3589710949642064191}
+  waterElement: {fileID: 9000330753608870642}
+  fireElement: {fileID: 7941355489926989483}
+  spriteRenderer: {fileID: 4151762077381053924}
+  airSprite: {fileID: 1171391220, guid: e0d4e120000854b62ba92e89215abd16, type: 3}
+  earthSprite: {fileID: 2082795833, guid: e0d4e120000854b62ba92e89215abd16, type: 3}
+  waterSprite: {fileID: -1660702155, guid: e0d4e120000854b62ba92e89215abd16, type: 3}
+  fireSprite: {fileID: -740455690, guid: e0d4e120000854b62ba92e89215abd16, type: 3}

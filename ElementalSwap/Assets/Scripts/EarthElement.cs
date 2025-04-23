@@ -6,6 +6,11 @@ public class EarthElement : ElementBase
     private PlayerMovement playerMovement;
     private bool nearHeavyObject = false;
 
+    private float attackCooldown = 0.5f;
+    [SerializeField] private Transform boulderPoint;
+    [SerializeField] private GameObject[] boulders;
+    private float cooldownTimer = Mathf.Infinity;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -18,12 +23,19 @@ public class EarthElement : ElementBase
 
         if (nearHeavyObject)
         {
-            playerMovement.speedModifier = 0.5f; // Reduce speed while near box
+            playerMovement.speedModifier = 0.5f; //Reduce speed while near box
         }
         else
         {
-            playerMovement.speedModifier = 1f; // Normal speed
+            playerMovement.speedModifier = 1f; //Normal speed
         }
+
+        //Boulder
+        if (Input.GetMouseButton(0) && cooldownTimer > attackCooldown && playerMovement.canAttack()) {
+            Attack();
+        }
+        cooldownTimer += Time.deltaTime;
+
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -46,5 +58,25 @@ public class EarthElement : ElementBase
     {
         base.OnSwitchTo();
         Debug.Log("Switched to Earth Element");
+    }
+
+    private void Attack()
+    {
+        cooldownTimer = 0;
+
+        int boulderIndex = FindBoulder();
+        Debug.Log("Boulder Index: " + boulderIndex);
+        boulders[boulderIndex].transform.position = boulderPoint.position;
+        boulders[boulderIndex].GetComponent<Boulder>().SetDirection(Mathf.Sign(transform.localScale.x));
+    }
+
+    private int FindBoulder()
+    {
+        for (int i = 0; i < boulders.Length; i++)
+        {
+            if (!boulders[i].activeInHierarchy)
+                return i;
+        }
+        return 0;
     }
 }

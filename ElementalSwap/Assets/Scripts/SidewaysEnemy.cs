@@ -47,6 +47,10 @@ public class SidewaysEnemy : MonoBehaviour
         {
             Deactivate();
         }
+        if (collision.tag == "Boulder")
+        {
+            Deactivate();
+        }
     }
     private void Deactivate()
     {

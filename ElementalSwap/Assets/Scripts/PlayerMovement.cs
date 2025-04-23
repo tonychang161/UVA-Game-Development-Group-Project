@@ -25,11 +25,14 @@ public class PlayerMovement : MonoBehaviour
     public float jumpBufferTime = 0.1f;
     private float jumpBufferCounter;
 
+    public LogicScript logic;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         originalScale = transform.localScale;
         boxSize = new Vector2(GetComponent<Collider2D>().bounds.size.x * 0.9f, 0.1f);
+        logic = LogicScript.instance;
     }
 
     void Update()
@@ -85,6 +88,14 @@ public class PlayerMovement : MonoBehaviour
     public bool canAttack()
     {
         return true;
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.gameObject.name == "Alter")
+        {
+            LogicScript.instance.nextLevel();
+        }
     }
 
     // Draw the ground check box in the editor for debugging
