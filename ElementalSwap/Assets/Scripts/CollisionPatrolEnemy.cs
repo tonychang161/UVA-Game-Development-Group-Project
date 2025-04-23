@@ -22,7 +22,7 @@ public class CollisionPatrolEnemy : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
         // Only process walls
-        if (collision.gameObject.CompareTag("Wall") || collision.gameObject.CompareTag("Enemy"))
+        if (collision.gameObject.CompareTag("Wall") || collision.gameObject.CompareTag("Enemy") || collision.gameObject.CompareTag("Heavy"))
         {
             foreach (ContactPoint2D contact in collision.contacts)
             {

@@ -20,7 +20,15 @@ public class Heavy : MonoBehaviour
         {
             //Unlock X and follow player horizontally
             UnlockX();
-            Vector2 targetPosition = new Vector2(player.position.x, rb.position.y);
+            float playerHalfWidth = player.GetComponent<Collider2D>().bounds.extents.x;
+            float rockHalfWidth = rb.GetComponent<Collider2D>().bounds.extents.x;
+
+            float buffer = .1f;
+
+            //Calculate target position at the edge of the player
+            float edgeX = player.position.x + (playerHalfWidth + rockHalfWidth + buffer) * Mathf.Sign(player.localScale.x); 
+
+            Vector2 targetPosition = new Vector2(edgeX, rb.position.y);
             rb.position = Vector2.MoveTowards(rb.position, targetPosition, followSpeed * Time.deltaTime);
 
             //Release grab if right-click released
