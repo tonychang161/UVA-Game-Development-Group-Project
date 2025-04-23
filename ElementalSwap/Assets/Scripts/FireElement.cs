@@ -11,6 +11,7 @@ public class FireElement : MonoBehaviour
     private Animator anim;
     private PlayerMovement playerMovement;
     private float cooldownTimer = Mathf.Infinity;
+    public LogicScript logic;
 
     private void Awake()
     {
@@ -18,9 +19,14 @@ public class FireElement : MonoBehaviour
         playerMovement = GetComponent<PlayerMovement>();
     }
 
+    private void Start()
+    {
+        logic = LogicScript.instance;
+    }
     private void Update()
     {
-        if (Input.GetMouseButton(1) && cooldownTimer > attackCooldown && playerMovement.canAttack())
+        if (!playerMovement.alive || logic.panel.activeSelf) return;
+        if (Input.GetMouseButton(0) && cooldownTimer > attackCooldown && playerMovement.canAttack())
             Attack();
 
         cooldownTimer += Time.deltaTime;

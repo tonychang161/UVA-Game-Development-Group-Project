@@ -1882,7 +1882,7 @@ PrefabInstance:
     - target: {fileID: 3443104870535351231, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: fireElement
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 950669810}
     - target: {fileID: 4111935938049567581, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.75
@@ -2061,6 +2061,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4111935938049567581, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
   m_PrefabInstance: {fileID: 950669793}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &950669810 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7941355489926989483, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+  m_PrefabInstance: {fileID: 950669793}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 950669794}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a9604074b784bb46ad23ddd8b706f36, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &989497520
 PrefabInstance:
   m_ObjectHideFlags: 0
