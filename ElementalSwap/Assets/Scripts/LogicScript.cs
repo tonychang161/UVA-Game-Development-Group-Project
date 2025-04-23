@@ -11,6 +11,8 @@ public class LogicScript : MonoBehaviour
     public int level;
     public Text levelText;
     public GameObject gameOverScreen;
+    public GameObject panel;
+    private bool hasDiedThisLevel = false;
 
     public static LogicScript instance;
 
@@ -56,6 +58,7 @@ public class LogicScript : MonoBehaviour
         levelText = GameObject.Find("LevelText")?.GetComponent<Text>();
         //If you have a component that is deactivated in the Canvas like the GameOverScreen, you can do this to find it.
         gameOverScreen = GameObject.Find("Canvas")?.transform.Find("GameOverScreen")?.gameObject;
+        panel = GameObject.Find("Canvas")?.transform.Find("Panel")?.gameObject;
         //We have to find the buttons in the GameOverScreen and set up their logic here.
         //This finds the button and adds a listener to it in runtime.
         Button restartButton = gameOverScreen?.transform.Find("RestartButton")?.GetComponent<Button>();
@@ -88,12 +91,21 @@ public class LogicScript : MonoBehaviour
             Debug.LogError("GameOverScreen not found!");
         }
 
+        if (!hasDiedThisLevel && panel != null) 
+        {
+            panel.SetActive(true);
+        } else
+        {
+            panel.SetActive(false);
+        }
+
     }
 
     //Switches the scene based on the build index of the next level (set in Unity).
     public void nextLevel()
     {
         //Load next level
+        hasDiedThisLevel = false;
         int nextLevelIndex = SceneManager.GetActiveScene().buildIndex + 1;
         if (nextLevelIndex < SceneManager.sceneCountInBuildSettings)
         {
@@ -119,6 +131,7 @@ public class LogicScript : MonoBehaviour
 
     public void gameOver()
     {
+        hasDiedThisLevel = true;
         gameOverScreen.SetActive(true);
     }
 

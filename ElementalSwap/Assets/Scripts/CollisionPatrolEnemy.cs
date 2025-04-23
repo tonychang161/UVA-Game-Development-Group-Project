@@ -51,7 +51,6 @@ public class CollisionPatrolEnemy : MonoBehaviour
             Deactivate();
         }
     }
-
     private void Deactivate()
     {
         gameObject.SetActive(false);
