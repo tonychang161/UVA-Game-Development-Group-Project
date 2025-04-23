@@ -3482,7 +3482,7 @@ GameObject:
   - component: {fileID: 1694592506}
   m_Layer: 0
   m_Name: objects_8
-  m_TagString: Chest
+  m_TagString: Alter
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3593,7 +3593,7 @@ Transform:
   m_GameObject: {fileID: 1694592505}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 12.93, y: -1.76, z: 0}
+  m_LocalPosition: {x: 13.15, y: -1.77, z: 0}
   m_LocalScale: {x: 5, y: 5, z: 5}
   m_ConstrainProportionsScale: 0
   m_Children: []
