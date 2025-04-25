@@ -17,6 +17,8 @@ public class LogicScript : MonoBehaviour
 
     public static LogicScript instance;
 
+    public List<string> selectedElements = new List<string>();
+
     // These functions ensure this script persists across scene loads:
     // - Awake(): Implements the singleton pattern to keep only one instance of the script alive,
     //            marks the GameObject to not be destroyed when loading a new scene,
@@ -154,6 +156,11 @@ public class LogicScript : MonoBehaviour
     {   
         hasStarted = true;
         panel.SetActive(false);
+    }
+
+    public void AssignElements(List<string> elements)
+    {
+        selectedElements = elements;
     }
 
 }

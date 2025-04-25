@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class ElementController : MonoBehaviour
@@ -13,45 +14,69 @@ public class ElementController : MonoBehaviour
     public Sprite waterSprite;
     public Sprite fireSprite;
 
+    private List<string> selectedElements = new List<string>();
+    private int currentElementIndex = 0;
+
+    private int level; 
+
+
     private void Start()
     {
-        // Disable all elements at the start
+        //Disable all elements at the start
         DisableAllElements();
 
-        // Enable pre-defined element based on level
-        int level = LogicScript.instance.level;
+        //Get selected elements from LogicScript
+        selectedElements = LogicScript.instance.selectedElements;
 
-        switch (level)
+        if (selectedElements.Count > 0)
         {
-            case 1:
-                ActivateElement(waterElement, waterSprite);
-                break;
-            case 2:
-                ActivateElement(earthElement, earthSprite);
-                break;
-            case 3:
-                ActivateElement(airElement, airSprite);
-                break;
-            case 4:
-                ActivateElement(fireElement, fireSprite);
-                break;
+            ActivateElementByName(selectedElements[currentElementIndex]);
         }
+
+        level = LogicScript.instance.level;
+
     }
 
     private void Update()
     {
-        // Example: Manual element switching (can customize keys)
-        if (Input.GetKeyDown(KeyCode.Alpha1)) ActivateElement(airElement, airSprite);
-        if (Input.GetKeyDown(KeyCode.Alpha2)) ActivateElement(earthElement, earthSprite);
-        if (Input.GetKeyDown(KeyCode.Alpha3)) ActivateElement(waterElement, waterSprite);
-        if (Input.GetKeyDown(KeyCode.Alpha4)) ActivateElement(fireElement, fireSprite);
+        if (level < 5) return;
+        //Check for input to switch elements
+        if (Input.GetKeyDown(KeyCode.Q))
+        {
+            SwitchElement();
+        }
     }
 
-    private void ActivateElement(MonoBehaviour element, Sprite elementSprite)
+    private void SwitchElement()
+    {
+        if (selectedElements.Count < 2) return; //Ensure at least two elements are selected
+
+        currentElementIndex = (currentElementIndex + 1) % selectedElements.Count;
+        ActivateElementByName(selectedElements[currentElementIndex]);
+    }
+
+    private void ActivateElementByName(string elementName)
     {
         DisableAllElements();
-        element.enabled = true;
-        spriteRenderer.sprite = elementSprite;
+        switch (elementName)
+        {
+            case "Air":
+                airElement.enabled = true;
+                spriteRenderer.sprite = airSprite;
+                break;
+            case "Earth":
+                earthElement.enabled = true;
+                spriteRenderer.sprite = earthSprite;
+                break;
+            case "Water":
+                waterElement.enabled = true;
+                spriteRenderer.sprite = waterSprite;
+                break;
+            case "Fire":
+                fireElement.enabled = true;
+                spriteRenderer.sprite = fireSprite;
+                break;
+        }
     }
 
     private void DisableAllElements()
