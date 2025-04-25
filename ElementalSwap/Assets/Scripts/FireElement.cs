@@ -25,7 +25,7 @@ public class FireElement : MonoBehaviour
     }
     private void Update()
     {
-        if (!playerMovement.alive || logic.panel.activeSelf) return;
+        if (!logic.shouldMove()) return;
         if (Input.GetMouseButton(0) && cooldownTimer > attackCooldown && playerMovement.canAttack())
             Attack();
 

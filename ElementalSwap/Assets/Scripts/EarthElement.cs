@@ -22,7 +22,7 @@ public class EarthElement : ElementBase
 
     void Update()
     {
-        if (!playerMovement.alive || logic.panel.activeSelf) return;
+        if (!logic.shouldMove()) return;
         float moveInput = Input.GetAxisRaw("Horizontal");
 
         if (nearHeavyObject)

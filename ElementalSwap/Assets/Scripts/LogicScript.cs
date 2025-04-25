@@ -1,9 +1,7 @@
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
-using Unity.VisualScripting;
 
 public class LogicScript : MonoBehaviour
 {
@@ -12,8 +10,9 @@ public class LogicScript : MonoBehaviour
     public Text levelText;
     public GameObject gameOverScreen;
     public GameObject panel;
-    private bool hasDiedThisLevel = false;
-    public bool hasStarted;
+    public GameObject elementSelectionCanvas;
+    public GameObject player;
+    private PlayerMovement playerController;
 
     public static LogicScript instance;
 
@@ -62,6 +61,9 @@ public class LogicScript : MonoBehaviour
         //If you have a component that is deactivated in the Canvas like the GameOverScreen, you can do this to find it.
         gameOverScreen = GameObject.Find("Canvas")?.transform.Find("GameOverScreen")?.gameObject;
         panel = GameObject.Find("Canvas")?.transform.Find("Panel")?.gameObject;
+        panel.SetActive(false);
+        elementSelectionCanvas = GameObject.Find("ElementSelectionCanvas")?.gameObject;
+        player = GameObject.Find("Player")?.gameObject;
         //We have to find the buttons in the GameOverScreen and set up their logic here.
         //This finds the button and adds a listener to it in runtime.
         Button restartButton = gameOverScreen?.transform.Find("RestartButton")?.GetComponent<Button>();
@@ -105,16 +107,14 @@ public class LogicScript : MonoBehaviour
             Debug.LogError("GameOverScreen not found!");
         }
 
-        if (!hasDiedThisLevel && panel != null) 
+        if (player != null)
         {
-            panel.SetActive(true);
-        } else
-        {
-            panel.SetActive(false);
+            playerController = player.GetComponent<PlayerMovement>();
         }
-
-        if(level <= 4) hasStarted = false;
-        else hasStarted = true;
+        else
+        {
+            Debug.LogError("Player not found!");
+        }
 
     }
 
@@ -122,7 +122,6 @@ public class LogicScript : MonoBehaviour
     public void nextLevel()
     {
         //Load next level
-        hasDiedThisLevel = false;
         int nextLevelIndex = SceneManager.GetActiveScene().buildIndex + 1;
         if (nextLevelIndex < SceneManager.sceneCountInBuildSettings)
         {
@@ -148,19 +147,30 @@ public class LogicScript : MonoBehaviour
 
     public void gameOver()
     {
-        hasDiedThisLevel = true;
         gameOverScreen.SetActive(true);
     }
 
     public void closeInstruction()
     {   
-        hasStarted = true;
         panel.SetActive(false);
     }
 
     public void AssignElements(List<string> elements)
     {
         selectedElements = elements;
+    }
+
+    public void togglePanel()
+    {
+        if (panel != null)
+        {
+            panel.SetActive(!panel.activeSelf);
+        }
+    }
+
+    public bool shouldMove() 
+    {
+        return !panel.activeSelf && !elementSelectionCanvas.activeSelf && playerController.alive;
     }
 
 }

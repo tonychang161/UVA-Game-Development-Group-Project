@@ -86,4 +86,14 @@ public class ElementController : MonoBehaviour
         waterElement.enabled = false;
         fireElement.enabled = false;
     }
+
+    public void RefreshSelectedElements()
+    {
+        selectedElements = LogicScript.instance.selectedElements;
+        if (selectedElements.Count > 0)
+        {
+            currentElementIndex = 0;
+            ActivateElementByName(selectedElements[currentElementIndex]);
+        }
+    }
 }

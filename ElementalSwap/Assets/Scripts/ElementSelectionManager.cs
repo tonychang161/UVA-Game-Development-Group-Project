@@ -1,11 +1,13 @@
 using UnityEngine;
 using UnityEngine.UI;
 using System.Collections.Generic;
+using UnityEditor.PackageManager;
 
 public class ElementSelectionManager : MonoBehaviour
 {
     public Toggle[] elementToggles;
     public Button proceedButton;
+    private int level;
 
     private void Start()
     {
@@ -16,7 +18,7 @@ public class ElementSelectionManager : MonoBehaviour
 
         proceedButton.onClick.AddListener(OnProceed);
         
-        int level = LogicScript.instance.level;
+        level = LogicScript.instance.level;
 
         if (level < 5)
         {
@@ -65,6 +67,7 @@ public class ElementSelectionManager : MonoBehaviour
 
     void OnToggleChanged()
     {
+        if (level < 5) return; //Skip if in tutorial level
         int selectedCount = 0;
         foreach (Toggle toggle in elementToggles)
         {
@@ -101,6 +104,8 @@ public class ElementSelectionManager : MonoBehaviour
         }
 
         LogicScript.instance.AssignElements(selectedElements);
-        gameObject.SetActive(false);
+        FindObjectOfType<ElementController>().RefreshSelectedElements();
+        transform.parent.gameObject.SetActive(false);
+        LogicScript.instance.togglePanel();
     }
 }

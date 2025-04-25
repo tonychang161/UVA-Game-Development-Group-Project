@@ -13,15 +13,18 @@ public class WaterElement : MonoBehaviour
 
     private bool isSwimming = false;
     private float _initialGravityScale;
+    public LogicScript logic;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         _initialGravityScale = rb.gravityScale;
+        logic = LogicScript.instance;
     }
 
     void Update()
     {
+        if (!logic.shouldMove()) return;
         if (isSwimming)
         {
             HandleSwimming();

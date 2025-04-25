@@ -221,6 +221,7 @@ MonoBehaviour:
   coyoteTime: 0.1
   jumpBufferTime: 0.05
   logic: {fileID: 0}
+  alive: 1
 --- !u!114 &-4608415993454555077
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -233,6 +234,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 93dc5fefe06af40089592c79cacf0d0c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  glidingSpeed: 1
+  _initialGravityScale: 1
+  logic: {fileID: 0}
 --- !u!114 &7941355489926989483
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -249,6 +253,7 @@ MonoBehaviour:
   firePoint: {fileID: 0}
   fireballs: []
   fireballSound: {fileID: 0}
+  logic: {fileID: 0}
 --- !u!114 &9000330753608870642
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -261,6 +266,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8ae687f5289e62144a4cfd65cb9311e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  swimUpForce: 3
+  sinkSpeed: 3
+  swimDrag: 3
+  logic: {fileID: 0}
 --- !u!114 &3589710949642064191
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -276,6 +285,7 @@ MonoBehaviour:
   elementSprite: {fileID: 2082795833, guid: e0d4e120000854b62ba92e89215abd16, type: 3}
   boulderPoint: {fileID: 0}
   boulders: []
+  logic: {fileID: 0}
 --- !u!114 &3443104870535351231
 MonoBehaviour:
   m_ObjectHideFlags: 0

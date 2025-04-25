@@ -42,7 +42,7 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        if (!alive || logic.panel.activeSelf) return;
+        if (!logic.shouldMove()) return;
         // Ground Check
         isGrounded = false;
         if (Mathf.Abs(rb.velocity.y) < 1e-4f)
