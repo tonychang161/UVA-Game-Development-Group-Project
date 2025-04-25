@@ -5870,6 +5870,7 @@ MonoBehaviour:
   coyoteTime: 0.1
   jumpBufferTime: 0.1
   logic: {fileID: 0}
+  alive: 1
 --- !u!114 &1214980359
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7329,7 +7330,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8165864969836792243, guid: 465fd19987e144e0f8504a8645a09826, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.25
+      value: 1.2
       objectReference: {fileID: 0}
     - target: {fileID: 8165864969836792243, guid: 465fd19987e144e0f8504a8645a09826, type: 3}
       propertyPath: m_LocalPosition.z
