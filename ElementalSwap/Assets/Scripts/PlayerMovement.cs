@@ -31,6 +31,8 @@ public class PlayerMovement : MonoBehaviour
 
     public bool alive = true;
 
+    Animator animator;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -38,6 +40,7 @@ public class PlayerMovement : MonoBehaviour
         boxSize = new Vector2(GetComponent<Collider2D>().bounds.size.x * 0.9f, 0.1f);
         logic = LogicScript.instance;
         alive = true;
+        animator = GetComponent<Animator>();
     }
 
     void Update()
@@ -55,8 +58,10 @@ public class PlayerMovement : MonoBehaviour
             if (hit != null)
                 isGrounded = true;
         }
+        animator.SetBool("isJumping", !isGrounded);
 
         float moveInput = Input.GetAxisRaw("Horizontal");
+        animator.SetFloat("Speed", Mathf.Abs(moveInput));
 
         // Coyote Time Logic
         if (isGrounded)
@@ -100,6 +105,7 @@ public class PlayerMovement : MonoBehaviour
         {
             transform.localScale = new Vector3(Mathf.Sign(moveInput) * originalScale.x, originalScale.y, originalScale.z);
         }
+
     }
 
     public bool canAttack()
