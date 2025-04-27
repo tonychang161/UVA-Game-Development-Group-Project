@@ -5023,7 +5023,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4906242949479436390, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5562820536708644475, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_Text
@@ -5885,7 +5885,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   glidingSpeed: 0
   _initialGravityScale: 0
-  logic: {fileID: 0}
 --- !u!61 &1214980360
 BoxCollider2D:
   m_ObjectHideFlags: 0
