@@ -49,6 +49,7 @@ GameObject:
   - component: {fileID: 9000330753608870642}
   - component: {fileID: 3589710949642064191}
   - component: {fileID: 3443104870535351231}
+  - component: {fileID: 1942344182682018396}
   m_Layer: 3
   m_Name: Player
   m_TagString: Player
@@ -307,3 +308,24 @@ MonoBehaviour:
   earthSprite: {fileID: 2082795833, guid: e0d4e120000854b62ba92e89215abd16, type: 3}
   waterSprite: {fileID: -1660702155, guid: e0d4e120000854b62ba92e89215abd16, type: 3}
   fireSprite: {fileID: -740455690, guid: e0d4e120000854b62ba92e89215abd16, type: 3}
+--- !u!95 &1942344182682018396
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7068583635205479001}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
