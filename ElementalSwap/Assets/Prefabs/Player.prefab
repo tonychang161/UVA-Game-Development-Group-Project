@@ -308,6 +308,11 @@ MonoBehaviour:
   earthSprite: {fileID: 2082795833, guid: e0d4e120000854b62ba92e89215abd16, type: 3}
   waterSprite: {fileID: -1660702155, guid: e0d4e120000854b62ba92e89215abd16, type: 3}
   fireSprite: {fileID: -740455690, guid: e0d4e120000854b62ba92e89215abd16, type: 3}
+  animator: {fileID: 1942344182682018396}
+  airController: {fileID: 9100000, guid: c0866e05c1916b847bcd44f67c43b878, type: 2}
+  earthController: {fileID: 9100000, guid: da4c24baa9b4bd442bedc03754b48f6b, type: 2}
+  waterController: {fileID: 9100000, guid: 02c11ed0d8b8db74ab3644a963c1c6fa, type: 2}
+  fireController: {fileID: 9100000, guid: 5b0c585fa03716b44a6f21092eb4d5fd, type: 2}
 --- !u!95 &1942344182682018396
 Animator:
   serializedVersion: 5
@@ -318,7 +323,7 @@ Animator:
   m_GameObject: {fileID: 7068583635205479001}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: c0866e05c1916b847bcd44f67c43b878, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
