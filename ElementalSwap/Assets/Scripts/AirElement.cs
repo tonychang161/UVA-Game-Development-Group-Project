@@ -37,52 +37,54 @@ public class AirElement : MonoBehaviour
         HandleCooldown();
     }
 
-// void HandleGliding()
-// {
-//     var glidingInput = Input.GetButton("Jump");
-//     if (glidingInput && rb.velocity.y <= 0)
-//     {
-//             rb.gravityScale = 0;
-//             rb.velocity = new Vector2(rb.velocity.x, -glidingSpeed);
-//             glideParticles.Play();
-//         }
-//     else
-//     {
-//         rb.gravityScale = _initialGravityScale;
-//         if (glideParticles.isPlaying)
-//             glideParticles.Stop();
-//     }
-// }
 void HandleGliding()
 {
     var glidingInput = Input.GetButton("Jump");
-    if (glidingInput && rb != null && rb.velocity.y <= 0)
+    if (glidingInput && rb.velocity.y <= 0)
     {
-        rb.gravityScale = 0;
-        rb.velocity = new Vector2(rb.velocity.x, -glidingSpeed);
-
-        if (glideParticles != null)
-        {
-            Debug.Log("Trying to PLAY glide particles");
-            glideParticles.Play();
+            rb.gravityScale = 0;
+            rb.velocity = new Vector2(rb.velocity.x, -glidingSpeed);
+            if(glideParticles != null){
+                glideParticles.Play();
+            }
         }
-        else
-        {
-            Debug.LogWarning("glideParticles is NULL!!!");
-        }
-    }
     else
     {
-        if (rb != null)
-            rb.gravityScale = _initialGravityScale;
-        
-        if (glideParticles != null && glideParticles.isPlaying)
-        {
-            Debug.Log("Stopping glide particles");
+        rb.gravityScale = _initialGravityScale;
+        if (glideParticles.isPlaying)
             glideParticles.Stop();
-        }
     }
 }
+// void HandleGliding()
+// {
+//     var glidingInput = Input.GetButton("Jump");
+//     if (glidingInput && rb != null && rb.velocity.y <= 0)
+//     {
+//         rb.gravityScale = 0;
+//         rb.velocity = new Vector2(rb.velocity.x, -glidingSpeed);
+
+//         if (glideParticles != null)
+//         {
+//             Debug.Log("Trying to PLAY glide particles");
+//             glideParticles.Play();
+//         }
+//         else
+//         {
+//             Debug.LogWarning("glideParticles is NULL!!!");
+//         }
+//     }
+//     else
+//     {
+//         if (rb != null)
+//             rb.gravityScale = _initialGravityScale;
+        
+//         if (glideParticles != null && glideParticles.isPlaying)
+//         {
+//             Debug.Log("Stopping glide particles");
+//             glideParticles.Stop();
+//         }
+//     }
+// }
 
 
 void HandleUpdraft()
