@@ -1210,11 +1210,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 36c74f5ab52b45440a2cfd883dfa2f81, type: 3}
---- !u!4 &147840338 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 2573124215991358271, guid: cd29c7624d597429bbebb4591a603b62, type: 3}
-  m_PrefabInstance: {fileID: 1157338550}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &199889016
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3765,63 +3760,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4614830381489404906, guid: 6b847334018dcf744bb1c3415584b9da, type: 3}
   m_PrefabInstance: {fileID: 1153382609}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &1157338550
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1996328772694314844}
-    m_Modifications:
-    - target: {fileID: 2573124215991358271, guid: cd29c7624d597429bbebb4591a603b62, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2573124215991358271, guid: cd29c7624d597429bbebb4591a603b62, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -1.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 2573124215991358271, guid: cd29c7624d597429bbebb4591a603b62, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2573124215991358271, guid: cd29c7624d597429bbebb4591a603b62, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2573124215991358271, guid: cd29c7624d597429bbebb4591a603b62, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2573124215991358271, guid: cd29c7624d597429bbebb4591a603b62, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2573124215991358271, guid: cd29c7624d597429bbebb4591a603b62, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2573124215991358271, guid: cd29c7624d597429bbebb4591a603b62, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: -90
-      objectReference: {fileID: 0}
-    - target: {fileID: 2573124215991358271, guid: cd29c7624d597429bbebb4591a603b62, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2573124215991358271, guid: cd29c7624d597429bbebb4591a603b62, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5916955537056246996, guid: cd29c7624d597429bbebb4591a603b62, type: 3}
-      propertyPath: m_Name
-      value: AirUpdraftParticles
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: cd29c7624d597429bbebb4591a603b62, type: 3}
 --- !u!1001 &1187360470
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4100,63 +4038,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!1001 &1372952254
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 1996328772694314844}
-    m_Modifications:
-    - target: {fileID: 4344883694201405594, guid: ca5ae6d13ff7740f39c5b4717a40d672, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4344883694201405594, guid: ca5ae6d13ff7740f39c5b4717a40d672, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -1.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 4344883694201405594, guid: ca5ae6d13ff7740f39c5b4717a40d672, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4344883694201405594, guid: ca5ae6d13ff7740f39c5b4717a40d672, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4344883694201405594, guid: ca5ae6d13ff7740f39c5b4717a40d672, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4344883694201405594, guid: ca5ae6d13ff7740f39c5b4717a40d672, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4344883694201405594, guid: ca5ae6d13ff7740f39c5b4717a40d672, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4344883694201405594, guid: ca5ae6d13ff7740f39c5b4717a40d672, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: -90
-      objectReference: {fileID: 0}
-    - target: {fileID: 4344883694201405594, guid: ca5ae6d13ff7740f39c5b4717a40d672, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4344883694201405594, guid: ca5ae6d13ff7740f39c5b4717a40d672, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6773065088015397344, guid: ca5ae6d13ff7740f39c5b4717a40d672, type: 3}
-      propertyPath: m_Name
-      value: AirGlideParticles
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: ca5ae6d13ff7740f39c5b4717a40d672, type: 3}
 --- !u!4 &1553937889 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4976433438944320858, guid: 7bf1d024d44953f4b981e538af68983a, type: 3}
@@ -4446,10 +4327,15 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!4 &1739212652 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4344883694201405594, guid: ca5ae6d13ff7740f39c5b4717a40d672, type: 3}
-  m_PrefabInstance: {fileID: 1372952254}
+--- !u!198 &1810033065 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 2135699057381206956, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+  m_PrefabInstance: {fileID: 1996328772694314843}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &1819892042 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 693592728005203942, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+  m_PrefabInstance: {fileID: 1996328772694314843}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &2040923524
 GameObject:
@@ -4652,6 +4538,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -4608415993454555077, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: glideParticles
+      value: 
+      objectReference: {fileID: 1810033065}
+    - target: {fileID: -4608415993454555077, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: updraftParticles
+      value: 
+      objectReference: {fileID: 1819892042}
     - target: {fileID: 17472137242579782, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.066
@@ -4829,12 +4723,6 @@ PrefabInstance:
     - {fileID: 930862597892828909, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
     - {fileID: 8765751483589246322, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
     m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 4111935938049567581, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1739212652}
-    - targetCorrespondingSourceObject: {fileID: 4111935938049567581, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 147840338}
     - targetCorrespondingSourceObject: {fileID: 4111935938049567581, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 314300293}

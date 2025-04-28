@@ -45,6 +45,11 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
+        if (Input.GetKeyDown(KeyCode.R))
+        {
+            LogicScript.instance.restartLevel();
+        }
+
         if (!logic.shouldMove()) return;
         // Ground Check
         isGrounded = false;
