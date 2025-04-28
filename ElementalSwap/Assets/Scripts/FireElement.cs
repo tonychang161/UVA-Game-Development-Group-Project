@@ -8,14 +8,12 @@ public class FireElement : MonoBehaviour
     [SerializeField] private GameObject[] fireballs;
     [SerializeField] private AudioClip fireballSound;
 
-    private Animator anim;
     private PlayerMovement playerMovement;
     private float cooldownTimer = Mathf.Infinity;
     public LogicScript logic;
 
     private void Awake()
     {
-        anim = GetComponent<Animator>();
         playerMovement = GetComponent<PlayerMovement>();
     }
 
@@ -34,13 +32,11 @@ public class FireElement : MonoBehaviour
 
     private void Attack()
     {
-        //SoundManager.instance.PlaySound(fireballSound);
-        anim.SetTrigger("attack");
         cooldownTimer = 0;
 
-
-        fireballs[FindFireball()].transform.position = firePoint.position;
-        fireballs[FindFireball()].GetComponent<Projectile>().SetDirection(Mathf.Sign(transform.localScale.x));
+        int fireballIndex = FindFireball();
+        fireballs[fireballIndex].transform.position = firePoint.position;
+        fireballs[fireballIndex].GetComponent<Projectile>().SetDirection(Mathf.Sign(transform.localScale.x));
     }
     private int FindFireball()
     {

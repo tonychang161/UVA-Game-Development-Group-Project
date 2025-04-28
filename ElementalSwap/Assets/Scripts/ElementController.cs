@@ -19,6 +19,14 @@ public class ElementController : MonoBehaviour
 
     private int level; 
 
+    public Animator animator;
+
+    public RuntimeAnimatorController airController;
+    public RuntimeAnimatorController earthController;
+    public RuntimeAnimatorController waterController;
+    public RuntimeAnimatorController fireController;
+
+
 
     private void Start()
     {
@@ -63,20 +71,25 @@ public class ElementController : MonoBehaviour
             case "Air":
                 airElement.enabled = true;
                 spriteRenderer.sprite = airSprite;
+                animator.runtimeAnimatorController = airController;
                 break;
             case "Earth":
                 earthElement.enabled = true;
                 spriteRenderer.sprite = earthSprite;
+                animator.runtimeAnimatorController = earthController;
                 break;
             case "Water":
                 waterElement.enabled = true;
                 spriteRenderer.sprite = waterSprite;
+                animator.runtimeAnimatorController = waterController;
                 break;
             case "Fire":
                 fireElement.enabled = true;
                 spriteRenderer.sprite = fireSprite;
+                animator.runtimeAnimatorController = fireController;
                 break;
         }
+        animator.Rebind();
     }
 
     private void DisableAllElements()

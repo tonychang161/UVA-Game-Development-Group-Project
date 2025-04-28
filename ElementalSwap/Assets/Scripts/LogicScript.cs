@@ -12,6 +12,7 @@ public class LogicScript : MonoBehaviour
     public GameObject panel;
     public GameObject elementSelectionCanvas;
     public GameObject player;
+    public GameObject tutorialPanel;
     private PlayerMovement playerController;
 
     public static LogicScript instance;
@@ -68,6 +69,7 @@ public class LogicScript : MonoBehaviour
         //This finds the button and adds a listener to it in runtime.
         Button restartButton = gameOverScreen?.transform.Find("RestartButton")?.GetComponent<Button>();
         Button continueButton = panel?.transform.Find("ContinueButton")?.GetComponent<Button>();
+
         if (restartButton != null)
         {
             restartButton.onClick.RemoveAllListeners();
@@ -114,6 +116,46 @@ public class LogicScript : MonoBehaviour
         else
         {
             Debug.LogError("Player not found!");
+        }
+
+        if (elementSelectionCanvas != null)
+        {
+            if (level == 5)
+            {
+                elementSelectionCanvas.SetActive(false);
+            }
+            else
+            {
+                elementSelectionCanvas.SetActive(true);
+            }
+        }
+        else
+        {
+            Debug.LogError("ElementSelectionCanvas not found!");
+        }
+
+        if (level == 5)
+        {
+            tutorialPanel = GameObject.Find("Canvas")?.transform.Find("TutorialOver")?.gameObject;
+            Button tutorialContinueButton = tutorialPanel?.transform.Find("ContinueButton")?.GetComponent<Button>();
+            if (tutorialContinueButton != null)
+            {
+                tutorialContinueButton.onClick.RemoveAllListeners();
+                tutorialContinueButton.onClick.AddListener(closeTutorialPanel);
+            }
+            else
+            {
+                Debug.LogError("TutorialContinueButton not found!");
+            }
+
+            if (tutorialPanel != null)
+            {
+                tutorialPanel.SetActive(true);
+            }
+            else
+            {
+                Debug.LogError("TutorialOver not found!");
+            }
         }
 
     }
@@ -170,7 +212,13 @@ public class LogicScript : MonoBehaviour
 
     public bool shouldMove() 
     {
-        return !panel.activeSelf && !elementSelectionCanvas.activeSelf && playerController.alive;
+        return !panel.activeSelf && !elementSelectionCanvas.activeSelf && playerController.alive && (tutorialPanel == null || !tutorialPanel.activeSelf);
+    }
+
+    public void closeTutorialPanel()
+    {   
+        elementSelectionCanvas.SetActive(true);
+        tutorialPanel.SetActive(false);
     }
 
 }

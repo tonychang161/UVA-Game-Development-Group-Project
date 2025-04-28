@@ -46,7 +46,17 @@ public class EarthElement : ElementBase
     {
         if (collision.gameObject.CompareTag("Heavy"))
         {
-            nearHeavyObject = true;
+            //Check if contact point is from the side
+            foreach (ContactPoint2D contact in collision.contacts)
+            {
+                Vector2 normal = contact.normal;
+                //If the normal is mostly vertical (up or down), ignore it
+                if (Mathf.Abs(normal.y) < 0.5f)
+                {
+                    nearHeavyObject = true;
+                    return;
+                }
+            }
         }
     }
 
