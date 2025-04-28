@@ -4,6 +4,8 @@ public class Heavy : MonoBehaviour
 {
     private Rigidbody2D rb;
     private Transform player;
+    private PlayerMovement playerMovement;
+    private ElementController elementController;
     private bool touchingPlayer = false;
     private bool grabbed = false;
 
@@ -39,7 +41,7 @@ public class Heavy : MonoBehaviour
         }
         else
         {
-            if (touchingPlayer)
+            if (touchingPlayer && elementController != null && elementController.isElement("Earth"))
             {
                 UnlockX(); //Allow pushing (box unlocked while touching player)
                 
@@ -62,6 +64,8 @@ public class Heavy : MonoBehaviour
         {
             touchingPlayer = true;
             player = collision.transform; //Track player reference for pulling
+            playerMovement = player.GetComponent<PlayerMovement>();
+            elementController = player.GetComponent<ElementController>();
         }
     }
 

@@ -109,4 +109,10 @@ public class ElementController : MonoBehaviour
             ActivateElementByName(selectedElements[currentElementIndex]);
         }
     }
+
+    public bool isElement(string elementName)
+    {
+        string currentElement = selectedElements[currentElementIndex];
+        return currentElement.Equals(elementName, System.StringComparison.OrdinalIgnoreCase);
+    }
 }
