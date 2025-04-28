@@ -2381,6 +2381,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -1.5
       objectReference: {fileID: 0}
+    - target: {fileID: 930862597892828909, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3589710949642064191, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: boulderPoint
       value: 
@@ -2536,6 +2540,10 @@ PrefabInstance:
     - target: {fileID: 8597768375372236971, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.y
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8765751483589246322, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

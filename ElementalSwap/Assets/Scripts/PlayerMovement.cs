@@ -139,4 +139,9 @@ public class PlayerMovement : MonoBehaviour
             }
         }
     }
+    public bool IsGrounded()
+        {
+            return isGrounded;
+        }
+
 }
