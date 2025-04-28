@@ -5,6 +5,6 @@ public class GoHomeButton : MonoBehaviour
 {
     public void GoToMainMenu()  
     {
-        SceneManager.LoadScene("LevelSelect");
+        SceneManager.LoadScene(0);
     }
 }

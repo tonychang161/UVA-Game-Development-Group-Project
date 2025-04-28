@@ -3168,7 +3168,7 @@ Tilemap:
     second:
       serializedVersion: 2
       m_TileIndex: 13
-      m_TileSpriteIndex: 13
+      m_TileSpriteIndex: 15
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -3295,12 +3295,12 @@ Tilemap:
     m_Data: {fileID: 0}
   - m_RefCount: 0
     m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
   - m_RefCount: 1
     m_Data: {fileID: 1609931947, guid: 66453c654294d2045aa5eb98e5ea9f7d, type: 3}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
   m_TileMatrixArray:
   - m_RefCount: 9
     m_Data:
@@ -4224,8 +4224,10 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 109264282222602276, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_text
-      value: Want an extra challenge? Try beating this level without killing any
-        enemies
+      value: 'Want an extra challenge? Try beating this level without killing any
+        enemies!
+
+        Don''t forget, you can Press R to restart the level!'
       objectReference: {fileID: 0}
     - target: {fileID: 109264282222602276, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_fontSize

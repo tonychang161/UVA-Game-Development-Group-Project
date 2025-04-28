@@ -55,6 +55,14 @@ public class LogicScript : MonoBehaviour
     //and sets up logic related to it.
     void InitializeUIElements()
     {
+        if (SceneManager.GetActiveScene().buildIndex == 11) 
+    {
+        return;
+    }
+          if (SceneManager.GetActiveScene().buildIndex == 0) 
+    {
+        return;
+    }
         //This is the code that will need to be replicated if you need the logic script to interact with other UI elements in the scene.
         //For example, if you want to add a pause menu, you would need to find the pause menu in the scene and set it up here.
         //"LevelText" are the names of the UI elements in the scene hierarchy.
