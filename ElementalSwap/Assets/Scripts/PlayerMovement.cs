@@ -125,6 +125,12 @@ public class PlayerMovement : MonoBehaviour
         {
             LogicScript.instance.nextLevel();
         }
+
+        if (other.gameObject.CompareTag("Enemy"))
+        {
+            alive = false;
+            logic.gameOver();
+        }
     }
 
     private void OnCollisionEnter2D(Collision2D collision)

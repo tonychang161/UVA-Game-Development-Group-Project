@@ -39,15 +39,7 @@ public class SidewaysEnemy : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        //if (collision.tag == "Player")
-        //{
-        //    collision.GetComponent<Health>().TakeDamage(damage);
-        //}
-        if (collision.tag == "Fireball")
-        {
-            Deactivate();
-        }
-        if (collision.tag == "Boulder")
+        if (collision.CompareTag("Fireball") || collision.CompareTag("Boulder"))
         {
             Deactivate();
         }

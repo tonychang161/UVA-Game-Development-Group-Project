@@ -10,14 +10,17 @@ public class Heavy : MonoBehaviour
     private bool grabbed = false;
 
     public float followSpeed = 50f; //How fast the box follows the player when grabbed
+    public LogicScript logic;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        logic = LogicScript.instance;
     }
 
     void Update()
     {
+        if (!logic.shouldMove()) return; 
         if (grabbed)
         {
             //Unlock X and follow player horizontally
