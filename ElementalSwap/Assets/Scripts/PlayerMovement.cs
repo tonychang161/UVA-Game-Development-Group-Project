@@ -115,6 +115,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
+        if (!alive) return;
         if (other.gameObject.name == "Alter")
         {
             LogicScript.instance.nextLevel();

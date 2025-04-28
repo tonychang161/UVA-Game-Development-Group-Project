@@ -3982,6 +3982,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -1.5
       objectReference: {fileID: 0}
+    - target: {fileID: 3443104870535351231, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: animator
+      value: 
+      objectReference: {fileID: 1996328772694314854}
     - target: {fileID: 3589710949642064191, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: boulderPoint
       value: 
