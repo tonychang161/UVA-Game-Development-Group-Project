@@ -6346,7 +6346,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5562820536708644475, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_Text
-      value: Level 7
+      value: Level 8
       objectReference: {fileID: 0}
     - target: {fileID: 5562820536708644475, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_FontData.m_FontSize
