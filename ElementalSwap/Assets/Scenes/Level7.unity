@@ -4084,7 +4084,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6606304690246792580, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: jumpForce
-      value: 6.5
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7068583635205479001, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_Name
