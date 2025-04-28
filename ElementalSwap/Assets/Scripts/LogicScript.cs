@@ -120,13 +120,11 @@ public class LogicScript : MonoBehaviour
 
         if (elementSelectionCanvas != null)
         {
-            if (level == 5)
+            bool shouldShowChildren = level != 5;
+
+            foreach (Transform child in elementSelectionCanvas.transform)
             {
-                elementSelectionCanvas.SetActive(false);
-            }
-            else
-            {
-                elementSelectionCanvas.SetActive(true);
+                child.gameObject.SetActive(shouldShowChildren);
             }
         }
         else
@@ -217,7 +215,10 @@ public class LogicScript : MonoBehaviour
 
     public void closeTutorialPanel()
     {   
-        elementSelectionCanvas.SetActive(true);
+        foreach (Transform child in elementSelectionCanvas.transform)
+        {
+            child.gameObject.SetActive(true);
+        }
         tutorialPanel.SetActive(false);
     }
 
