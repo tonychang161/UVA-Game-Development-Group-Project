@@ -954,6 +954,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   followSpeed: 5
+  logic: {fileID: 0}
 --- !u!212 &416539188
 SpriteRenderer:
   m_ObjectHideFlags: 0
