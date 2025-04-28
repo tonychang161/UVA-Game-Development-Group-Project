@@ -4084,11 +4084,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 109264282222602276, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_text
-      value: Welcome to the forest peaks, where those as the masters of the element
+      value: "Welcome to the forest peaks, where those as the masters of the element
         of Air learn to move with grace! In this level, you'll discover the power
-        of the wind. Hold down the space bar while falling to glide gently through
-        the air. Can't jump onto a platform? Try left-clicking to get an updraft!
-        The cooldown is 5 seconds so use it wisely!
+        of the wind. \n\nHold down the space bar while falling to glide gently through
+        the air. \n\nCan't jump onto a platform? Try left-clicking to get an updraft!
+        The cooldown is 5 seconds so use it wisely!"
       objectReference: {fileID: 0}
     - target: {fileID: 109264282222602276, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_fontSize
@@ -4180,19 +4180,43 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1089455095110846828, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -13.341193
+      value: -15.042614
       objectReference: {fileID: 0}
     - target: {fileID: 1089455095110846828, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -172.17862
+      value: -240.43213
       objectReference: {fileID: 0}
     - target: {fileID: 4906242949479436390, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5001378535961406257, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5001378535961406257, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 201.7251
+      objectReference: {fileID: 0}
+    - target: {fileID: 5001378535961406257, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -0.96954346
+      objectReference: {fileID: 0}
+    - target: {fileID: 5001378535961406257, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 1.9791718
+      objectReference: {fileID: 0}
     - target: {fileID: 5562820536708644475, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_Text
       value: Level 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8060933208396441315, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -461.62164
+      objectReference: {fileID: 0}
+    - target: {fileID: 8060933208396441315, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 356.15417
       objectReference: {fileID: 0}
     - target: {fileID: 8371569314327122540, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_Name

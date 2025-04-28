@@ -6203,8 +6203,8 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 109264282222602276, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_text
-      value: No enemies to worry about here! Test our your water and air platforming
-        skills! It is possiblle to beat this level using only one element
+      value: "You can beat this level by avoiding the enemies! \nTest out and try
+        different ways."
       objectReference: {fileID: 0}
     - target: {fileID: 109264282222602276, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_fontSize

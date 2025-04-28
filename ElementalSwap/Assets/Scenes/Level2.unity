@@ -344,11 +344,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 109264282222602276, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_text
-      value: Welcome to the swamps, where those harnessing the power of the Earth
+      value: "Welcome to the swamps, where those harnessing the power of the Earth
         love to train! Here, you have the chance to figure out the earth element!
-        Certain objects are designated as "heavy" and only YOU can move them. Run
-        into them to push them, and hold right click to pull them. Having trouble
-        with enemies? Press left click to throw a rolling boulder!
+        \n\nCertain objects are designated as \"heavy\" and only YOU can move them.
+        Run into them to push them, and hold right click to pull them. \n\nHaving
+        trouble with enemies? Press left click to throw a rolling boulder!"
       objectReference: {fileID: 0}
     - target: {fileID: 109264282222602276, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_fontSize
@@ -440,23 +440,31 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1089455095110846828, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -4
+      value: -5.4417934
       objectReference: {fileID: 0}
     - target: {fileID: 1089455095110846828, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -191
+      value: -257.9245
       objectReference: {fileID: 0}
     - target: {fileID: 4906242949479436390, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5001378535961406257, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5001378535961406257, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 49.9122
+      value: 214.8287
+      objectReference: {fileID: 0}
+    - target: {fileID: 5001378535961406257, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5001378535961406257, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 9.255208
+      value: -21.3253
       objectReference: {fileID: 0}
     - target: {fileID: 5562820536708644475, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_Text
@@ -464,11 +472,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8060933208396441315, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -460
+      value: -467.46854
       objectReference: {fileID: 0}
     - target: {fileID: 8060933208396441315, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 275
+      value: 368.15405
       objectReference: {fileID: 0}
     - target: {fileID: 8371569314327122540, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_Name
@@ -1195,6 +1203,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   followSpeed: 5
+  logic: {fileID: 0}
 --- !u!1 &1339034332
 GameObject:
   m_ObjectHideFlags: 0
@@ -1993,6 +2002,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   followSpeed: 5
+  logic: {fileID: 0}
 --- !u!212 &1674300808
 SpriteRenderer:
   m_ObjectHideFlags: 0

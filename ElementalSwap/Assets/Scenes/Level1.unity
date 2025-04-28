@@ -919,9 +919,9 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 109264282222602276, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_text
-      value: Welcome to the first level! Here you'll master the element of water.
-        Hold down the space bar to swim gracefully and explore the depths using the
-        power of water! You can Press R to restart the level!
+      value: "Welcome to the first level! Here you'll master the element of water.
+        \n\nHold down the space bar to swim gracefully and explore the depths using
+        the power of water! \n\nYou can Press R to restart the level!"
       objectReference: {fileID: 0}
     - target: {fileID: 695620635463202760, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_Pivot.x
@@ -1003,9 +1003,45 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1089455095110846828, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -7.143179
+      objectReference: {fileID: 0}
+    - target: {fileID: 1089455095110846828, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -286.35773
+      objectReference: {fileID: 0}
+    - target: {fileID: 1219775868964964709, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4906242949479436390, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5001378535961406257, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 8.2158
+      objectReference: {fileID: 0}
+    - target: {fileID: 5001378535961406257, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 260.1666
+      objectReference: {fileID: 0}
+    - target: {fileID: 5001378535961406257, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 1.4262697
+      objectReference: {fileID: 0}
+    - target: {fileID: 5001378535961406257, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -6.8222
+      objectReference: {fileID: 0}
+    - target: {fileID: 8060933208396441315, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -466.01013
+      objectReference: {fileID: 0}
+    - target: {fileID: 8060933208396441315, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 386.34668
       objectReference: {fileID: 0}
     - target: {fileID: 8371569314327122540, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
       propertyPath: m_Name
