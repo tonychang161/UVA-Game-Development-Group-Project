@@ -219,8 +219,12 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 17472137242579782, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.041
+      objectReference: {fileID: 0}
+    - target: {fileID: 17472137242579782, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.557003
+      value: -1.621
       objectReference: {fileID: 0}
     - target: {fileID: 4111935938049567581, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_LocalScale.x
@@ -5885,6 +5889,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   glidingSpeed: 0
   _initialGravityScale: 0
+  logic: {fileID: 0}
 --- !u!61 &1214980360
 BoxCollider2D:
   m_ObjectHideFlags: 0

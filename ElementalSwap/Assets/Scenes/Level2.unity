@@ -2477,11 +2477,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 17472137242579782, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.066
+      value: 0.052
       objectReference: {fileID: 0}
     - target: {fileID: 17472137242579782, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.5
+      value: -1.619
       objectReference: {fileID: 0}
     - target: {fileID: 3589710949642064191, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: boulderPoint
@@ -2521,15 +2521,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4111935938049567581, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.75
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4111935938049567581, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -8.29
+      value: -8.182
       objectReference: {fileID: 0}
     - target: {fileID: 4111935938049567581, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.06
+      value: -3.217
       objectReference: {fileID: 0}
     - target: {fileID: 4111935938049567581, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_LocalPosition.z
