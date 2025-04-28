@@ -592,6 +592,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6b847334018dcf744bb1c3415584b9da, type: 3}
+--- !u!198 &415908952 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 693592728005203942, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+  m_PrefabInstance: {fileID: 1996328772694314843}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &485848971
 GameObject:
   m_ObjectHideFlags: 0
@@ -901,6 +906,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 563195255}
   m_CullTransparentMesh: 1
+--- !u!198 &651797712 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 2135699057381206956, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+  m_PrefabInstance: {fileID: 1996328772694314843}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &757703149
 GameObject:
   m_ObjectHideFlags: 0
@@ -3527,6 +3537,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -4608415993454555077, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: glideParticles
+      value: 
+      objectReference: {fileID: 651797712}
+    - target: {fileID: -4608415993454555077, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
+      propertyPath: updraftParticles
+      value: 
+      objectReference: {fileID: 415908952}
     - target: {fileID: 17472137242579782, guid: 81557203a49471e4cb611e703fac52b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.066
