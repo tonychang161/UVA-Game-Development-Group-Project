@@ -123,7 +123,9 @@ public class PlayerMovement : MonoBehaviour
         if (!alive) return;
         if (other.gameObject.name == "Alter")
         {
-            LogicScript.instance.nextLevel();
+            PlayerPrefs.SetInt("UnlockedLevel", logic.level + 1);
+            PlayerPrefs.Save();
+            logic.nextLevel();
         }
 
         if (other.gameObject.CompareTag("Enemy"))
