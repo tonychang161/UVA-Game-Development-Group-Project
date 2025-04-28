@@ -4676,7 +4676,7 @@ PrefabInstance:
       propertyPath: m_text
       value: No enemies to worry about here! Test out your platforming skills! It
         is technically possible to beat this level with only the earth element but
-        you have to make a few pixel jump, feel free to try for an extra challenge
+        you have to make a pretty hard jump, feel free to try for an extra challenge
         :)
       objectReference: {fileID: 0}
     - target: {fileID: 109264282222602276, guid: 04a6f28b1dff00140969c42717b56641, type: 3}
