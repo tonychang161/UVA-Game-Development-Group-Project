@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -37,24 +38,52 @@ public class AirElement : MonoBehaviour
         HandleCooldown();
     }
 
+// void HandleGliding()
+// {
+//     var glidingInput = Input.GetButton("Jump");
+//     if (glidingInput && rb.velocity.y <= 0)
+//     {
+//             rb.gravityScale = 0;
+//             rb.velocity = new Vector2(rb.velocity.x, -glidingSpeed);
+//             if(glideParticles != null){
+//                 // Debug.Log(glideParticles);
+//                 glideParticles.Play();
+//             }
+//         }
+//     else
+//     {
+//         rb.gravityScale = _initialGravityScale;
+//     //     if (glideParticles.isPlaying)
+//     //         glideParticles.Stop();
+//     // }}
+//     }
+// }
 void HandleGliding()
 {
     var glidingInput = Input.GetButton("Jump");
+
     if (glidingInput && rb.velocity.y <= 0)
     {
-            rb.gravityScale = 0;
-            rb.velocity = new Vector2(rb.velocity.x, -glidingSpeed);
-            if(glideParticles != null){
-                glideParticles.Play();
-            }
+        rb.gravityScale = 0;
+        rb.velocity = new Vector2(rb.velocity.x, -glidingSpeed);
+
+        if (glideParticles != null && !glideParticles.isPlaying)
+        {
+            Debug.Log("Playing Glide Particles");
+            glideParticles.Play(); // Only play if not already playing
         }
+    }
     else
     {
         rb.gravityScale = _initialGravityScale;
-        if (glideParticles.isPlaying)
-            glideParticles.Stop();
+
+        if (glideParticles != null && glideParticles.isPlaying)
+        {
+            glideParticles.Stop(); // Only stop if currently playing
+        }
     }
 }
+
 // void HandleGliding()
 // {
 //     var glidingInput = Input.GetButton("Jump");
